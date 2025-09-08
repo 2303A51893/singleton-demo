@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Singleton Design Pattern Demos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Singleton Design Pattern – Web App Demo</h1>
+  <div class="grid">
+
+    <!-- Food Delivery -->
+    <div class="card">
+      <h2>🍔 Food Delivery App</h2>
+      <div class="actions">
+        <button onclick="FoodApp.getInstance().setTax(0.1)">Set Tax 10%</button>
+        <button onclick="FoodApp.getInstance().setDiscount(0.2)">Set Discount 20%</button>
+        <button onclick="FoodApp.getInstance().calculatePrice(100)">Calculate Price (₹100)</button>
+      </div>
+      <div id="food-output" class="output">State will appear here</div>
+    </div>
+
+    <!-- Banking -->
+    <div class="card">
+      <h2>🏦 Banking App</h2>
+      <div class="actions">
+        <button onclick="BankServer.getInstance().deposit(500)">Deposit ₹500</button>
+        <button onclick="BankServer.getInstance().withdraw(200)">Withdraw ₹200</button>
+        <button onclick="BankServer.getInstance().showTransactions()">Show Transactions</button>
+      </div>
+      <div id="bank-output" class="output">State will appear here</div>
+    </div>
+
+    <!-- E-commerce -->
+    <div class="card">
+      <h2>🛒 E-commerce App</h2>
+      <div class="actions">
+        <button onclick="CartManager.getInstance().addItem('Laptop', 50000)">Add Laptop ₹50,000</button>
+        <button onclick="CartManager.getInstance().addItem('Phone', 20000)">Add Phone ₹20,000</button>
+        <button onclick="CartManager.getInstance().removeItem('Phone')">Remove Phone</button>
+        <button onclick="CartManager.getInstance().showCart()">Show Cart</button>
+      </div>
+      <div id="cart-output" class="output">State will appear here</div>
+    </div>
+
+    <!-- Ride-Hailing -->
+    <div class="card">
+      <h2>🚖 Ride-Hailing App</h2>
+      <div class="actions">
+        <button onclick="RideManager.getInstance().startRide('Home→Office', 200)">Start Ride (Home→Office ₹200)</button>
+        <button onclick="RideManager.getInstance().endRide()">End Ride</button>
+      </div>
+      <div id="ride-output" class="output">State will appear here</div>
+    </div>
+
+  </div>
+
+  <script src="js/singleton.js"></script>
+</body>
+</html>
